@@ -15,7 +15,7 @@ Trivial
 # Configure Texlipse
 
 1. In den Einstellungen vom Eclipse unter den Menüpunkt "Texlipse" den Pfad zur Latex Distribution angeben und Apply drücken. Alle Programme sollen nun wie im Screenshot unten den Pfad angegeben haben.
-1. Unter "Viewer Settings" ein DVI-Viewer herauspicken (z.b. kdvi) und dort ein dvi Programm angeben (im Miktex sollte automatisch ein dvi Viewer dabei sein).
+1. Unter "Viewer Settings" ein PDF-Viewer herauspicken (z.b. acrobatread) und dort ein PDF Viewer angeben (z.b. Acrobat Reader).
 1. Go to the Team/Git/Projects page, and uncheck 'Automatically ignore resources by adding them to .gitignore' checkbox.
 
 ![Texlipse Config 1](https://cloud.githubusercontent.com/assets/292258/19152705/9dba4b7e-8bd3-11e6-9051-7914f17aa3d7.png)
