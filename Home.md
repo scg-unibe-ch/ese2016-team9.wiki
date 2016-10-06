@@ -1,5 +1,8 @@
 Welcome to the ese2016-team9 wiki!
 
+# Install Miktex
+
+Trivial
 
 # Install Texlipse
 
